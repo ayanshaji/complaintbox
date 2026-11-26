@@ -25,7 +25,7 @@ pipeline {
                             ${scannerHome}/bin/sonar-scanner \
                             -Dsonar.projectKey=complaintbox \
                             -Dsonar.projectName=complaintbox \
-                            -Dsonar.sources=complaintbox
+                            -Dsonar.sources=complaint_box
                         """
                     }
                 }
