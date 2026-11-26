@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'ayanshaji/project4'
+        DOCKER_IMAGE = 'ayanshaji/complaintbox'
     }
 
     stages {
@@ -11,7 +11,7 @@ pipeline {
         stage('Git Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/ayanshaji/project4.git'
+                    url: 'https://github.com/ayanshaji/complaintbox.git'
             }
         }
 
