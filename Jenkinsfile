@@ -23,9 +23,9 @@ pipeline {
                     withSonarQubeEnv('sonarqube') {
                         sh """
                             ${scannerHome}/bin/sonar-scanner \
-                            -Dsonar.projectKey=project4 \
-                            -Dsonar.projectName=project4 \
-                            -Dsonar.sources=project4
+                            -Dsonar.projectKey=complaintbox \
+                            -Dsonar.projectName=complaintbox \
+                            -Dsonar.sources=complaintbox
                         """
                     }
                 }
