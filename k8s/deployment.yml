@@ -1,0 +1,21 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: complaintbox
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: complaintbox
+  template:
+    metadata:
+      labels:
+        app: complaintbox
+    spec:
+      containers:
+        - name: complaintbox
+          image: ayanshaji/complaintbox:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
